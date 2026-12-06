@@ -224,3 +224,5 @@ require (
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
+
+replace github.com/longhorn/backupstore => github.com/0byte-coding/backupstore v0.0.0-20261206010756-1d2bc4331ac3
